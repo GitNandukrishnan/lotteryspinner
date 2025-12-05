@@ -1,0 +1,19 @@
+@keyframes zoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.2); /* zoom to 120% */
+  }
+}
+
+.animate-zoom {
+  animation: zoom 10s ease-in-out infinite alternate;
+}
+@font-face {
+  font-family: 'AspireSCBlackOblique-Regular';
+ src: url('../assets/fonts/AspireSCBlackOblique-Regular.ttf') format('truetype');
+
+  font-weight: normal;
+  font-style: normal;
+}
